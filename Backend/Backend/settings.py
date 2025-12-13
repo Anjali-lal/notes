@@ -147,3 +147,10 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 CORS_ALLOW_ALL_ORIGINS = True
 CORS_ALLOW_CREDENTIALS = True
+
+
+CORS_ALLOWED_ORIGINS = [
+    "https://notes-n79g-ds7yovkze-anjali-lals-projects.vercel.app/",
+]
+
+CORS_ALLOW_HEADERS = ['*']

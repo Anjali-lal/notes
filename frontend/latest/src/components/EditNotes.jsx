@@ -33,7 +33,7 @@ function EditNotes() {
   const handleUpdate = async (e) => {
     e.preventDefault();
     try {
-      await axiosinstance
+      await axiosInstance
 
 .put(`/notes/${id}/`, {
         title,

@@ -2,7 +2,7 @@ import { useState } from "react";
 import logo from "../assets/logo.jpg";
 import toast from "react-hot-toast";
 import {useNavigate} from "react-router-dom";
-import axiosInstance from "../api/axiosinstance";
+import axiosInstance from "../api/Axiosinstance.jsx";
 
 
 

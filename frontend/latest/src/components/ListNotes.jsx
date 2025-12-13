@@ -1,6 +1,6 @@
 import { Edit, Trash2, Plus } from "lucide-react";
 import { useEffect, useState } from "react";
-import axiosInstance from "../api/axiosinstance";
+import axiosInstance from "../api/Axiosinstance.jsx";
 
 
 function ListNotes() {

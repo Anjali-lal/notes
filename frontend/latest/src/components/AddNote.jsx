@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axiosinstance
- from "../api/axiosinstance";
+ from "../api/Axiosinstance.jsx";
 
 
 

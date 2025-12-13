@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import axiosInstance from "../api/axiosinstance";
+import axiosInstance from "../api/Axiosinstance";
+
 
 
 function AddNote() {

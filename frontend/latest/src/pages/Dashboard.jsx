@@ -7,9 +7,8 @@ function Dashboard() {
   return (
     <div>
         <Navbar/>
-    
         <ListNotes/>
-            <Footer/>
+        <Footer/>
     </div>
   )
 }

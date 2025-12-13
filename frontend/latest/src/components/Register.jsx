@@ -2,7 +2,8 @@ import { useState } from "react";
 import logo from "../assets/logo.jpg";
 import toast from "react-hot-toast";
 import {useNavigate} from "react-router-dom";
-import axiosInstance from "../api/axiosInstance.jsx";
+import axiosInstance from "../api/axiosinstance";
+
 
 
 function Register() {
@@ -13,8 +14,7 @@ function Register() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try{
-      const response = await axiosInstance
-.post("/register/",{
+      const response = await axiosInstance.post("/register/",{
         username,
         password,
       });

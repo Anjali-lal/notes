@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import axiosInstance
- from "../api/axiosInstance";
+import axiosInstance from "../api/axiosinstance";
+
 
 
 
@@ -16,6 +16,7 @@ function EditNotes() {
   const fetchNote = async () => {
     try {
       const response = await axiosInstance
+
 .get(`/notes/${id}/`);
       console.log(response,"EditResponseess")
       setTitle(response.data.title);
@@ -32,7 +33,8 @@ function EditNotes() {
   const handleUpdate = async (e) => {
     e.preventDefault();
     try {
-      await axiosInstance
+      await axiosinstance
+
 .put(`/notes/${id}/`, {
         title,
         content,

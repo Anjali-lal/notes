@@ -1,8 +1,6 @@
 import { Edit, Trash2, Plus } from "lucide-react";
 import { useEffect, useState } from "react";
-import axiosInstance
- from "../api/axiosInstance";
-
+import axiosInstance from "../api/axiosinstance";
 
 
 function ListNotes() {
@@ -13,6 +11,7 @@ function ListNotes() {
   const loadNotes = async () => {
     try {
       const response = await axiosInstance
+
 .get("/notes/");
       console.log(response,"notesResponse")
       setNotes(response.data);
@@ -30,7 +29,8 @@ function ListNotes() {
     if (!window.confirm("Are you sure you want to delete this note?")) return;
 
     try {
-      await axiosInstance
+      await axiosinstance
+
 .delete(`/notes/${id}/`);
       loadNotes(); // refresh list after delete
     } catch (err) {

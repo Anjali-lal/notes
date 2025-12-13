@@ -2,8 +2,9 @@ import {Navigate}  from "react-router-dom";
 import { jwtDecode } from "jwt-decode";
 import { REFRESH_TOKEN ,ACCESS_TOKEN} from "../constants";
 import { useEffect, useState } from "react";
-import axiosInstance
- from "../api/axiosInstance";
+import axiosinstance
+
+ from "../api/axiosinstance";
 
 
 
@@ -19,7 +20,8 @@ function ProtectedRoute({children}){
     const refreshToken= async () =>{
         const refreshT= localStorage.getItem(REFRESH_TOKEN)
         try{
-            const res= await axiosInstance
+            const res= await axiosinstance
+
 .post("/token/refresh/",{
                 refresh:refreshT
             })

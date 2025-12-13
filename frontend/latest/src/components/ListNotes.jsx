@@ -29,7 +29,7 @@ function ListNotes() {
     if (!window.confirm("Are you sure you want to delete this note?")) return;
 
     try {
-      await axiosinstance
+      await axiosInstance
 
 .delete(`/notes/${id}/`);
       loadNotes(); // refresh list after delete

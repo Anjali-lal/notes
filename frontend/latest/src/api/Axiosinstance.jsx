@@ -1,11 +1,13 @@
 import axios from 'axios';
 import { ACCESS_TOKEN } from '../constants';
 
-const axiosInstance= axios.create({
+const axiosInstance
+= axios.create({
   baseURL:import.meta.env.VITE_API_URL
 });
 
-axiosInstance.interceptors.request.use(
+axiosInstance
+.interceptors.request.use(
     (config) => {
     const token = localStorage.getItem(ACCESS_TOKEN);
     console.log(token ,"TOKEN FROM AXIOS INSTANCE PAGE")
@@ -19,4 +21,5 @@ axiosInstance.interceptors.request.use(
   }
 );
 
-export default axiosInstance;
+export default axiosInstance
+;

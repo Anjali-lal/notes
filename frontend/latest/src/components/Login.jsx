@@ -3,7 +3,8 @@ import { Link, useNavigate } from "react-router-dom";
 import logo from "../assets/logo.jpg";
 import toast from "react-hot-toast";
 import { ACCESS_TOKEN } from "../constants";
-import axiosInstance from "../api/Axiosinstance";
+import axiosInstance
+ from "../api/axiosInstance";
 
 
 
@@ -16,7 +17,8 @@ export default function Login() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const response = await axiosInstance.post("/login/", {
+      const response = await axiosInstance
+.post("/login/", {
         username, 
         password,
       });

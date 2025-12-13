@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import axiosInstance from "../api/Axiosinstance";
+import axiosInstance from "../api/axiosInstance";
 
 
 
@@ -12,7 +12,8 @@ function AddNote() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await axiosInstance.post("/notes/", {
+      await axiosInstance
+.post("/notes/", {
         title,
         content,
       });

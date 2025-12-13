@@ -150,7 +150,7 @@ CORS_ALLOW_CREDENTIALS = True
 
 
 CORS_ALLOWED_ORIGINS = [
-    "https://notes-n79g-ds7yovkze-anjali-lals-projects.vercel.app/",
+    "https://notes-ovx9.vercel.app/",
 ]
 
 CORS_ALLOW_HEADERS = ['*']
